@@ -18,3 +18,13 @@ App Oberfläche
 ![CB_funk_Rufzzeichen_V2](https://github.com/Freyl1s/cb_funk_rufzeichenliste/assets/15275741/8cc9b33e-0a81-484a-a494-6fae7e032995)
 ## Funktionen
 Folgende Funktionen sollen in dieser Version vorhanden sein:
+- Login beim Start der App / Authentifizierung
+- Volltextsuche über separates Feld
+- Scrollbalken
+- Sprung auf Datensatz via Buchstaben-Button
+- Aktualisierung der Daten per Button
+- Eigene Einträge hinzufügen
+- Einstellungen
+-> - Spalten bearbeiten = Spalten in der App ein und Ausblenden
+->
+
