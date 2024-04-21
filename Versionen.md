@@ -25,6 +25,9 @@ Folgende Funktionen sollen in dieser Version vorhanden sein:
 - Aktualisierung der Daten per Button
 - Eigene Einträge hinzufügen
 - Einstellungen
--> - Spalten bearbeiten = Spalten in der App ein und Ausblenden
-->
+* Spalten bearbeiten = Spalten in der App ein und Ausblenden
+* Dark Mode = Oberfläche Hell oder Dunkel anzeigen
+* Eigene Einträge Löschen = Löscht alle eigenen Einträge
+* Login löschen = Löscht den Login
+* Bug melden = Funktion um Fehler zu melden
 
