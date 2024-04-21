@@ -2,10 +2,20 @@ An dieser Stelle wird das Layout gezeigt und welche Funktionen in welchen Versio
 # V1.0
 App Oberfläche
 ![CB_funk_Rufzzeichen_V1](https://github.com/Freyl1s/cb_funk_rufzeichenliste/assets/15275741/8df1dd33-66d9-4da8-bcfa-2ae5de31b0cd)
-
+## Funktionen
+Folgende Funktionen sollen in dieser Version vorhanden sein:
+- Beim Starten der App werden die Daten Synchronisiert
+- Kein Login nötig
+- Volltext Suchfeld wird angezeigt
+- Stand der Daten sind ersichtlich
+- Ein Scrollbalken soll vorhanden sein für eine einfachere Bedienung
+- Hilfe-Button bei dem ein Feedback hinterlegt werden kann (Emailversand?)
 
 # V2.0
 Login
 ![CB_funk_Rufzzeichen_V2_login](https://github.com/Freyl1s/cb_funk_rufzeichenliste/assets/15275741/486747b8-8780-467e-9aa2-77220f51bdd1)
 App Oberfläche
 ![CB_funk_Rufzzeichen_V2](https://github.com/Freyl1s/cb_funk_rufzeichenliste/assets/15275741/8cc9b33e-0a81-484a-a494-6fae7e032995)
+## Funktionen
+Folgende Funktionen sollen in dieser Version vorhanden sein:
+- 
