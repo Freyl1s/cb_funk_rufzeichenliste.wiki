@@ -1,13 +1,13 @@
 # Datenbankfelder
 Hier werden die benötigten Datenbankfelder hinterlegt
-cb_rufzeichen = Das CB Rufzeichen
-afu_rufzeichen = Das Amateurfunk Rufzeichen
-padetradio_vara = ?
-cb_vorname = Vorname
-letzte_aenderung = Wann hat der CB User seine Daten das lezte mal aktualisiert
-letzter_import = Wann hat die App den letzen import erstellt / Zeitstempel falls es vom User ein Eintrag ist
-letzter_aktueller_Stand = Von wann sind die Daten auf der Internetseite (separates Feld)
-eintrag_manuell = boolean Feld = true wenn es sich um einen eigenen Eintrag handelt (ab V2.0) 
+- cb_rufzeichen = Das CB Rufzeichen
+- afu_rufzeichen = Das Amateurfunk Rufzeichen
+- padetradio_vara = ?
+- cb_vorname = Vorname
+- letzte_aenderung = Wann hat der CB User seine Daten das lezte mal aktualisiert
+- letzter_import = Wann hat die App den letzen import erstellt / Zeitstempel falls es vom User ein Eintrag ist
+- letzter_aktueller_Stand = Von wann sind die Daten auf der Internetseite (separates Feld)
+- eintrag_manuell = boolean Feld = true wenn es sich um einen eigenen Eintrag handelt (ab V2.0) 
 
 An dieser Stelle wird das Layout gezeigt und welche Funktionen in welchen Versionen vorhanden sind
 # V1.0
