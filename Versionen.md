@@ -9,7 +9,7 @@ Hier werden die benötigten Datenbankfelder hinterlegt
 - letzter_aktueller_Stand = Von wann sind die Daten auf der Internetseite (separates Feld)
 - eintrag_manuell = boolean Feld = true wenn es sich um einen eigenen Eintrag handelt (ab V2.0) 
 
-#Layout
+# Layout
 An dieser Stelle wird das Layout gezeigt und welche Funktionen in welchen Versionen vorhanden sind
 ## V1.0
 App Oberfläche
