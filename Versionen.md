@@ -31,3 +31,6 @@ Folgende Funktionen sollen in dieser Version vorhanden sein:
 > * Login löschen = Löscht den Login
 > * Bug melden = Funktion um Fehler zu melden
 
+# V3.0
+- Biometrischer Login
+
