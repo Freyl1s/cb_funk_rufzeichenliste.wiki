@@ -9,11 +9,12 @@ Hier werden die benötigten Datenbankfelder hinterlegt
 - letzter_aktueller_Stand = Von wann sind die Daten auf der Internetseite (separates Feld)
 - eintrag_manuell = boolean Feld = true wenn es sich um einen eigenen Eintrag handelt (ab V2.0) 
 
+#Layout
 An dieser Stelle wird das Layout gezeigt und welche Funktionen in welchen Versionen vorhanden sind
-# V1.0
+## V1.0
 App Oberfläche
 ![CB_funk_Rufzzeichen_V1](https://github.com/Freyl1s/cb_funk_rufzeichenliste/assets/15275741/8df1dd33-66d9-4da8-bcfa-2ae5de31b0cd)
-## Funktionen
+### Funktionen
 Folgende Funktionen sollen in dieser Version vorhanden sein:
 - Beim Starten der App werden die Daten Synchronisiert
 - Kein Login nötig
@@ -22,12 +23,12 @@ Folgende Funktionen sollen in dieser Version vorhanden sein:
 - Ein Scrollbalken soll vorhanden sein für eine einfachere Bedienung
 - Hilfe-Button bei dem ein Feedback hinterlegt werden kann (Emailversand?)
 
-# V2.0
+## V2.0
 Login
 ![CB_funk_Rufzzeichen_V2_login](https://github.com/Freyl1s/cb_funk_rufzeichenliste/assets/15275741/486747b8-8780-467e-9aa2-77220f51bdd1)
 App Oberfläche
 ![CB_funk_Rufzzeichen_V2](https://github.com/Freyl1s/cb_funk_rufzeichenliste/assets/15275741/8cc9b33e-0a81-484a-a494-6fae7e032995)
-## Funktionen
+### Funktionen
 Folgende Funktionen sollen in dieser Version vorhanden sein:
 - Login beim Start der App / Authentifizierung
 - Volltextsuche über separates Feld
@@ -42,6 +43,6 @@ Folgende Funktionen sollen in dieser Version vorhanden sein:
 > * Login löschen = Löscht den Login
 > * Bug melden = Funktion um Fehler zu melden
 
-# V3.0
+## V3.0
 - Biometrischer Login
 
