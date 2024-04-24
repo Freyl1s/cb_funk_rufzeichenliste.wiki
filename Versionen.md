@@ -1,5 +1,12 @@
 # Datenbankfelder
 Hier werden die benötigten Datenbankfelder hinterlegt
+## app_db
+- aktueller_login = Wann hat sich der User angemeldet
+- letzter_login = Wann war der letzte Login des User
+- darkmode_activ = wurde in den Einstellungen der Darkmode aktiviert (ab V2.0)
+- app_version = Version der App
+
+## cb_daten_db
 - cb_rufzeichen = Das CB Rufzeichen
 - afu_rufzeichen = Das Amateurfunk Rufzeichen
 - padetradio_vara = ?
@@ -45,4 +52,5 @@ Folgende Funktionen sollen in dieser Version vorhanden sein:
 
 ## V3.0
 - Biometrischer Login
+- Vielleicht Einbau eines EasterEgg (z.B an Weinachten Schneeflocken im UI, oder am Samichlaustag eine Zipfelmüzte)
 
