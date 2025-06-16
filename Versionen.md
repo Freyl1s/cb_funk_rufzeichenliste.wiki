@@ -28,8 +28,10 @@ Folgende Funktionen sollen in dieser Version vorhanden sein:
 - Beim Starten der App werden die Daten Synchronisiert
 - Kein Login nötig
 - Volltext Suchfeld wird angezeigt
-- Stand der Daten sind ersichtlich
 - Ein Scrollbalken soll vorhanden sein für eine einfachere Bedienung
+
+## V1.1
+- Stand der Daten sind ersichtlich
 - Hilfe-Button bei dem ein Feedback hinterlegt werden kann (Emailversand?)
 
 ## V2.0
